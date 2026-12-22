@@ -37,3 +37,23 @@ h1 {
 .pokemon-card h2 {
     text-transform: capitalize;
 }
+
+.grass {
+    background-color: #a8d5a2;
+}
+
+.fire {
+    background-color: #ffb38a;
+}
+
+.water {
+    background-color: #a2c9ed;
+}
+
+.bug {
+    background-color: #c9d99b;
+}
+
+.normal {
+    background-color: #d7d3cb;
+}

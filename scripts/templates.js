@@ -1,6 +1,6 @@
 function pokemonTemplate(pokemons) {
     return `
-        <li class="pokemon-card">
+        <li class="pokemon-card ${pokemons.types[0].type.name}">
             <span>#${pokemons.id}</span>
             <h2>${pokemons.name}</h2>
 
