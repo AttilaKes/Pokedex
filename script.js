@@ -1,6 +1,9 @@
 let data;
 let pokemonDetails = [];
 
+let limit = 20;
+let offset = 0;
+
 async function init() {
     data = await getData();
     await loadPokemonDetails();
@@ -15,7 +18,7 @@ async function getData() {
 
     try {
         response = await fetch(
-            "https://pokeapi.co/api/v2/pokemon?limit=20&offset=0",
+            `https://pokeapi.co/api/v2/pokemon?${limit}=20&${offset}=0`,
         );
         responseData = await response.json();
     } catch (error) {
@@ -36,6 +39,14 @@ async function loadPokemonDetails() {
         let pokemon = await getPokemonDetails(data.results[i].url);
         pokemonDetails.push(pokemon);
     }
+}
+
+async function loadMorePokemon() {
+    offset += limit;
+
+    data = await getData();
+    await loadPokemonDetails();
+    renderPokemon();
 }
 
 function renderPokemon() {
