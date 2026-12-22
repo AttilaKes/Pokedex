@@ -1,9 +1,11 @@
 let data;
-let pokemonDetails;
+let pokemonDetails = [];
 
 async function init() {
     data = await getData();
     console.log(data);
+
+    await loadPokemonDetails();
 
     pokemonDetails = await getPokemonDetails(data.results[0].url);
     console.log(pokemonDetails);
@@ -41,11 +43,18 @@ async function getPokemonDetails(url) {
     return responseData;
 }
 
+async function loadPokemonDetails() {
+    for (let i = 0; i < data.results.length; i++) {
+        let pokemon = await getPokemonDetails(data.results[i].url);
+        pokemonDetails.push(pokemon);
+    }
+}
+
 function renderPokemon() {
     let pokemons = document.getElementById("pokemon-container");
     pokemons.innerHTML = "";
 
-    for (let i = 0; i < data.results.length; i++) {
-        pokemons.innerHTML += pokemonTemplate(data.results[i]);
+    for (let i = 0; i < pokemonDetails.length; i++) {
+        pokemons.innerHTML += pokemonTemplate(pokemonDetails[i]);
     }
 }
