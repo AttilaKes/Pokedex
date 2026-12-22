@@ -14,3 +14,13 @@ function pokemonTemplate(pokemons) {
         </li>
     `;
 }
+
+function getPokemonTypes(pokemons) {
+    let types = "";
+
+    for (let i = 0; i < pokemons.types.length; i++) {
+        types += pokemons.types[i].type.name + " ";
+    }
+
+    return types;
+}
