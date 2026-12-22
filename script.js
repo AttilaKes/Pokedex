@@ -42,11 +42,17 @@ async function loadPokemonDetails() {
 }
 
 async function loadMorePokemon() {
+    const button = document.getElementById("load-more-btn");
+
+    button.disabled = true;
+
     offset += limit;
 
     data = await getData();
     await loadPokemonDetails();
     renderPokemon();
+
+    button.disabled = false;
 }
 
 function renderPokemon() {
