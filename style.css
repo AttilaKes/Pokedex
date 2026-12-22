@@ -3,10 +3,6 @@ h1 {
     text-align: center;
 }
 
-.pokemon-card {
-    display: flex;
-}
-
 #pokemon-container {
     display: flex;
     flex-wrap: wrap;

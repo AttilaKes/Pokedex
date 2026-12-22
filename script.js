@@ -1,7 +1,7 @@
 let data;
-let pokemonDetails = [];
+const pokemonDetails = [];
 
-let limit = 20;
+const limit = 20;
 let offset = 0;
 
 async function init() {
