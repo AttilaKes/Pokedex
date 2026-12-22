@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Pokedex</title>
+        <title>Pokédex</title>
         <link rel="icon" href="./assets/icons/favicon.svg" />
 
         <script src="./scripts/templates.js"></script>
@@ -16,5 +16,48 @@
         <link rel="stylesheet" href="./styles/responsive.css" />
     </head>
 
-    <body></body>
+    <body>
+        <header class="page_header">
+            <div class="content_wrapper header_content">
+                <a href="./index.html">
+                    <img
+                        class="pokedex_logo"
+                        src="assets/icons/pokedex-logo.svg"
+                        alt="Zur Pokédex-Startseite"
+                    />
+                </a>
+                <h1>Pokédex</h1>
+                <label for="pokemon_search">Pokémon suchen</label>
+                <input
+                    type="search"
+                    id="pokemon_search"
+                    placeholder="Namen eingeben …"
+                />
+                <button aria-label="Suchen nach Pokémon">Suchen</button>
+            </div>
+        </header>
+        <main>
+            <section>
+                <ul id="pokemon-container"></ul>
+                <button aria-label="Mehr Pokémon laden">Mehr laden</button>
+            </section>
+            <section></section>
+            <section></section>
+        </main>
+        <footer>
+            <div class="content_wrapper footer_content">
+                <p class="copyright">
+                    <img
+                        src="./assets/icons/copyright.svg"
+                        alt="©"
+                        width="20"
+                        height="20"
+                    />
+                    2026 Pokédex
+                </p>
+                <a href="./impressum.html">Impressum</a>
+                <a href="./impressum.html#cookies">Cookies</a>
+            </div>
+        </footer>
+    </body>
 </html>

@@ -1,0 +1,4 @@
+# Ignore all PDF files in the project and its subdirectories
+*.pdf
+# Ignore macOS Finder metadata files
+.DS_Store

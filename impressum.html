@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Impressum | Pokedex</title>
+        <title>Impressum | Pokédex</title>
         <link rel="icon" href="./assets/icons/favicon.svg" />
 
         <link rel="stylesheet" href="./styles/fonts.css" />
@@ -13,5 +13,65 @@
         <link rel="stylesheet" href="./styles/responsive.css" />
     </head>
 
-    <body></body>
+    <body>
+        <header class="page_header">
+            <div class="content_wrapper header_content">
+                <a href="./index.html">
+                    <img
+                        class="pokedex_logo"
+                        src="assets/icons/pokedex-logo.svg"
+                        alt="Zur Pokédex-Startseite"
+                    />
+                </a>
+            </div>
+        </header>
+
+        <main class="content_wrapper imprint">
+            <h1>Impressum</h1>
+
+            <section>
+                <h2>Betreiber der Website</h2>
+                <!-- Übungsprojekt mit echtem Namen und Beispieladresse -->
+                <p>Attila Kestane</p>
+                <p>Musterstraße 1</p>
+                <p>12345 Musterstadt</p>
+            </section>
+
+            <section>
+                <h2>Kontakt</h2>
+                <p>
+                    E-Mail
+                    <a href="mailto:kontakt@example.com">kontakt@example.com</a>
+                </p>
+            </section>
+
+            <section>
+                <h2>Über dieses Projekt</h2>
+                <p>Dieser Pokédex ist ein Übungsprojekt im Kurs der Developer Akademie.</p>
+            </section>
+
+            <section id="cookies">
+                <h2>Cookies</h2>
+                <p>Diese Website verwendet keine Cookies.</p>
+            </section>
+
+            <p><a href="./index.html">Zurück zum Pokédex</a></p>
+        </main>
+
+        <footer>
+            <div class="content_wrapper footer_content">
+                <p class="copyright">
+                    <img
+                        src="./assets/icons/copyright.svg"
+                        alt="©"
+                        width="20"
+                        height="20"
+                    />
+                    2026 Pokédex
+                </p>
+                <a href="./impressum.html">Impressum</a>
+                <a href="./impressum.html#cookies">Cookies</a>
+            </div>
+        </footer>
+    </body>
 </html>
