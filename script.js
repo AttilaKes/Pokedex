@@ -3,22 +3,10 @@ let pokemonDetails = [];
 
 async function init() {
     data = await getData();
-    console.log(data);
-
     await loadPokemonDetails();
-
-    pokemonDetails = await getPokemonDetails(data.results[0].url);
-    console.log(pokemonDetails);
-
     renderPokemon();
 
-    console.log(pokemonDetails.id);
-    console.log(pokemonDetails.name);
-    console.log(pokemonDetails.sprites.front_default);
-    console.log(pokemonDetails.types);
-    console.log(pokemonDetails.stats[0].base_stat);
-    console.log(pokemonDetails.stats[1].base_stat);
-    console.log(pokemonDetails.stats[2].base_stat);
+    console.log(pokemonDetails);
 }
 
 async function getData() {
