@@ -18,7 +18,7 @@ async function getData() {
 
     try {
         response = await fetch(
-            `https://pokeapi.co/api/v2/pokemon?${limit}=20&${offset}=0`,
+            `https://pokeapi.co/api/v2/pokemon?limit=${limit}&offset=${offset}`,
         );
         responseData = await response.json();
     } catch (error) {
