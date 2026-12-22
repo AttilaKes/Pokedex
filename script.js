@@ -38,6 +38,16 @@ async function loadPokemonDetails() {
     }
 }
 
+function getPokemonTypes(pokemons) {
+    let types = "";
+
+    for (let i = 0; i < pokemons.types.length; i++) {
+        types += pokemons.types[i].types.name + " ";
+    }
+
+    return types;
+}
+
 function renderPokemon() {
     let pokemons = document.getElementById("pokemon-container");
     pokemons.innerHTML = "";

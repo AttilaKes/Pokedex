@@ -7,7 +7,7 @@ function pokemonTemplate(pokemons) {
             <img src="${pokemons.sprites.front_default}"
                  alt="${pokemons.name}">
 
-            <p>Typ: ${pokemons.types[0].type.name}</p>
+            <p>Typ: ${getPokemonTypes(pokemons)}</p>
             <p>HP: ${pokemons.stats[0].base_stat}</p>
             <p>Attack: ${pokemons.stats[1].base_stat}</p>
             <p>Defense: ${pokemons.stats[2].base_stat}</p>
